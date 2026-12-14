@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Victor Riveros"
+  },
+  "description": "Desarrollo fullstack con selección de tecnologías y carga de guías según la tarea.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "defaultPrompt": "Usa la skill fullstack para identificar el stack de mi proyecto y aplicar solo las guías necesarias.",
+        "developerName": "Victor Riveros",
+        "displayName": "Fullstack Skills",
+        "longDescription": "Selecciona guías según el módulo y la tarea. Incluye backend Go con Fiber o TypeScript con Hono, web con SvelteKit, aplicaciones Flutter, escritorio con Wails y pautas de diseño, autorización y sesiones Redis.",
+        "shortDescription": "Guías de desarrollo fullstack",
+        "category": "Developer Tools"
+      }
+    }
+  },
+  "keywords": [
+    "fullstack",
+    "go",
+    "typescript",
+    "hono",
+    "sveltekit",
+    "flutter"
+  ],
+  "name": "fullstack-skills",
+  "version": "0.2.22"
+}

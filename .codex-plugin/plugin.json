@@ -1,0 +1,24 @@
+{
+  "name": "fullstack-skills",
+  "version": "0.2.22",
+  "description": "Desarrollo fullstack con selección de tecnologías y carga de guías según la tarea.",
+  "author": {
+    "name": "Victor Riveros"
+  },
+  "keywords": [
+    "fullstack",
+    "go",
+    "typescript",
+    "hono",
+    "sveltekit",
+    "flutter"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "defaultPrompt": "Usa la skill fullstack para identificar el stack de mi proyecto y aplicar solo las guías necesarias.",
+    "developerName": "Victor Riveros",
+    "displayName": "Fullstack Skills",
+    "longDescription": "Selecciona guías según el módulo y la tarea. Incluye backend Go con Fiber o TypeScript con Hono, web con SvelteKit, aplicaciones Flutter, escritorio con Wails y pautas de diseño, autorización y sesiones Redis.",
+    "shortDescription": "Guías de desarrollo fullstack"
+  }
+}

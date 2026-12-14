@@ -1,0 +1,8 @@
+# Librería Svelte compartida
+
+Activa esta estructura solo cuando el usuario la elija o el proyecto ya tenga una librería compartida. La coexistencia de la landing y la app de escritorio por sí sola no requiere crear un paquete. Si el usuario solicita ambos frentes y la decisión de compartir sigue abierta, plantea la opción cuando haya componentes concretos que reutilizar.
+
+- Reutiliza el workspace del proyecto y su gestor de paquetes. En un monorepo nuevo, organiza la landing en `web/`, la app Wails en su directorio con su propio frontend y un paquete interno como `packages/ui/`, siguiendo las convenciones del repositorio.
+- Extrae al paquete los componentes realmente compartidos, como botones, inputs, selectores, iconos y tokens. Aplica Svelte 5, TypeScript, Bits UI y CSS nativo en bloques `<style>`. Define una API pública de imports y un punto de entrada para los tokens compartidos. Usa el empaquetado Svelte con `@sveltejs/package` cuando el proyecto necesite una salida empaquetada y declara Svelte como dependencia par de la librería.
+- Mantén el paquete compatible con la compilación de SvelteKit y del frontend Svelte de Wails. Pasa datos, callbacks y snippets mediante props. Mantén rutas, layouts de página, código exclusivo del servidor, configuración por plataforma y bindings nativos en sus aplicaciones. Evita imports de `$app/*`, `$env/*` y de bindings Wails en la librería.
+- En la landing conserva SSR cuando aplique. En Wails conserva la salida estática y el flujo de empaquetado nativo. Verifica el análisis y el build de ambos consumidores tras cambiar un componente compartido.
