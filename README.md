@@ -2,6 +2,17 @@
 
 Plugin de Victor Riveros con 14 skills en español para desarrollar y mantener aplicaciones fullstack. La guía principal identifica el módulo que cambia y selecciona las instrucciones pertinentes.
 
+## Instalación desde GitHub en Codex
+
+En una versión de Codex CLI con soporte para plugins, ejecuta una vez cada comando en este orden.
+
+```sh
+codex plugin marketplace add https://github.com/sappsdev/fullstack-skills.git
+codex plugin add fullstack-skills@sappsdev
+```
+
+El identificador de este plugin es `fullstack-skills@sappsdev`. La instalación anterior `fullstack-modular@fullstack-local` es independiente. Si tienes ambas activas, puedes desactivar la anterior para evitar que aparezcan las mismas skills dos veces.
+
 ## Uso
 
 Con el plugin instalado, invoca `$fullstack` o elige una skill específica.
