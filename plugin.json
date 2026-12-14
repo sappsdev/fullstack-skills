@@ -12,7 +12,9 @@
         "displayName": "Fullstack Skills",
         "longDescription": "Selecciona guías según el módulo y la tarea. Incluye backend Go con Fiber o TypeScript con Hono, web con SvelteKit, aplicaciones Flutter, escritorio con Wails y pautas de diseño, autorización y sesiones Redis.",
         "shortDescription": "Guías de desarrollo fullstack",
-        "category": "Developer Tools"
+        "category": "Developer Tools",
+        "logo": "./assets/sappsdev.png",
+        "composerIcon": "./assets/sappsdev.png"
       }
     }
   },

@@ -19,6 +19,8 @@
     "developerName": "Victor Riveros",
     "displayName": "Fullstack Skills",
     "longDescription": "Selecciona guías según el módulo y la tarea. Incluye backend Go con Fiber o TypeScript con Hono, web con SvelteKit, aplicaciones Flutter, escritorio con Wails y pautas de diseño, autorización y sesiones Redis.",
-    "shortDescription": "Guías de desarrollo fullstack"
+    "shortDescription": "Guías de desarrollo fullstack",
+    "logo": "./assets/sappsdev.png",
+    "composerIcon": "./assets/sappsdev.png"
   }
 }
